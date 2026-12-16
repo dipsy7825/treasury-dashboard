@@ -31,6 +31,10 @@
     },
     {
       "label": "5.50%",
+      "value": 0.069
+    },
+    {
+      "label": "5.60%",
       "value": 0.03
     },
     {
@@ -38,25 +42,21 @@
       "value": 0.0285
     },
     {
-      "label": "5.60%",
-      "value": 0.0275
+      "label": "5.90%",
+      "value": 0.022
     },
     {
-      "label": "5.90%",
-      "value": 0.0225
+      "label": "6.00%",
+      "value": 0.0135
     },
     {
       "label": "5.80%",
       "value": 0.013
-    },
-    {
-      "label": "6.00%",
-      "value": 0.0085
     }
   ],
   "event_title": "How high will 30-year Treasury yield go before 2027?",
   "event_slug": "how-high-will-30-year-treasury-yield-go-before-2027",
   "source_url": "https://polymarket.com/event/how-high-will-30-year-treasury-yield-go-before-2027",
-  "fetched_at_utc": "2026-12-16T06:17:09.399250Z",
+  "fetched_at_utc": "2026-12-16T21:28:47.985081Z",
   "calendar_source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
 }
