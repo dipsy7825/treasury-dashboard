@@ -1,60 +1,60 @@
 {
-  "latest_date": "12/14/2026",
-  "previous_date": "12/11/2026",
+  "latest_date": "12/15/2026",
+  "previous_date": "12/14/2026",
   "yields": {
-    "1 Mo": 4.29,
+    "1 Mo": 4.3,
     "1.5 Month": 4.34,
     "2 Mo": 4.39,
     "3 Mo": 4.39,
-    "4 Mo": 4.5,
+    "4 Mo": 4.49,
     "6 Mo": 4.58,
-    "1 Yr": 4.69,
-    "2 Yr": 4.72,
-    "3 Yr": 4.7,
-    "5 Yr": 4.7,
-    "7 Yr": 4.76,
-    "10 Yr": 4.86,
-    "20 Yr": 5.28,
+    "1 Yr": 4.67,
+    "2 Yr": 4.67,
+    "3 Yr": 4.66,
+    "5 Yr": 4.66,
+    "7 Yr": 4.73,
+    "10 Yr": 4.84,
+    "20 Yr": 5.27,
     "30 Yr": 5.24
   },
   "table": [
     {
       "tenor": "2 Yr",
-      "current": 4.72,
-      "change_bp": -2.0,
-      "avg_1w": 4.7733,
-      "avg_1m": 4.7555,
-      "avg_ytd": 4.134,
-      "avg_52w": 4.1021
+      "current": 4.67,
+      "change_bp": -5.0,
+      "avg_1w": 4.7533,
+      "avg_1m": 4.7514,
+      "avg_ytd": 4.1362,
+      "avg_52w": 4.1044
     },
     {
       "tenor": "5 Yr",
-      "current": 4.7,
-      "change_bp": -3.0,
-      "avg_1w": 4.78,
-      "avg_1m": 4.806,
-      "avg_ytd": 4.28,
-      "avg_52w": 4.2521
+      "current": 4.66,
+      "change_bp": -4.0,
+      "avg_1w": 4.75,
+      "avg_1m": 4.799,
+      "avg_ytd": 4.2816,
+      "avg_52w": 4.2537
     },
     {
       "tenor": "10 Yr",
-      "current": 4.86,
+      "current": 4.84,
       "change_bp": -2.0,
-      "avg_1w": 4.935,
-      "avg_1m": 4.9815,
-      "avg_ytd": 4.5837,
-      "avg_52w": 4.5631
+      "avg_1w": 4.9067,
+      "avg_1m": 4.9748,
+      "avg_ytd": 4.5848,
+      "avg_52w": 4.5642
     },
     {
       "tenor": "30 Yr",
       "current": 5.24,
-      "change_bp": -2.0,
-      "avg_1w": 5.31,
-      "avg_1m": 5.3495,
-      "avg_ytd": 5.0871,
-      "avg_52w": 5.0742
+      "change_bp": 0.0,
+      "avg_1w": 5.2883,
+      "avg_1m": 5.3443,
+      "avg_ytd": 5.0877,
+      "avg_52w": 5.0749
     }
   ],
-  "fetched_at_utc": "2026-12-15T15:32:19.030782Z",
+  "fetched_at_utc": "2026-12-16T09:32:49.485561Z",
   "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv"
 }
