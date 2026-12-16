@@ -1,118 +1,5 @@
 [
   {
-    "timestamp": "2026-09-16T17:25:19.408181Z",
-    "next_meeting": "2026-09-16",
-    "event_slug": "fed-decisions-jun-sep",
-    "probabilities": [
-      {
-        "label": "Other",
-        "value": 0.87
-      },
-      {
-        "label": "Pause\u2013Pause\u2013Pause",
-        "value": 0.135
-      },
-      {
-        "label": "Pause\u2013Pause\u2013Cut",
-        "value": 0.002
-      },
-      {
-        "label": "Cut\u2013Pause\u2013Pause",
-        "value": 0.0
-      },
-      {
-        "label": "Cut\u2013Pause\u2013Cut",
-        "value": 0.0
-      },
-      {
-        "label": "Cut\u2013Cut\u2013Pause",
-        "value": 0.0
-      },
-      {
-        "label": "Cut\u2013Cut\u2013Cut",
-        "value": 0.0
-      },
-      {
-        "label": "Pause\u2013Cut\u2013Pause",
-        "value": 0.0
-      },
-      {
-        "label": "Pause\u2013Cut\u2013Cut",
-        "value": 0.0
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-09-16T20:18:51.536854Z",
-    "next_meeting": "2026-09-16",
-    "event_slug": "fed-decision-in-september-762",
-    "probabilities": [
-      {
-        "label": "25 bps increase",
-        "value": 0.9995
-      },
-      {
-        "label": "50+ bps decrease",
-        "value": 0.0
-      },
-      {
-        "label": "25 bps decrease",
-        "value": 0.0
-      },
-      {
-        "label": "No change",
-        "value": 0.0
-      },
-      {
-        "label": "50+ bps increase",
-        "value": 0.0
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-09-16T23:06:56.771106Z",
-    "next_meeting": "2026-09-16",
-    "event_slug": "how-low-will-5-year-treasury-yield-get-in-september",
-    "probabilities": [
-      {
-        "label": "Below 4.49%",
-        "value": 0.44
-      },
-      {
-        "label": "Below 4.52%",
-        "value": 0.365
-      },
-      {
-        "label": "Below 4.46%",
-        "value": 0.245
-      },
-      {
-        "label": "Below 4.43%",
-        "value": 0.195
-      },
-      {
-        "label": "Below 4.40%",
-        "value": 0.14
-      },
-      {
-        "label": "Below 4.37%",
-        "value": 0.13
-      },
-      {
-        "label": "Below 4.32%",
-        "value": 0.08
-      },
-      {
-        "label": "Below 4.27%",
-        "value": 0.07
-      },
-      {
-        "label": "Below 4.20%",
-        "value": 0.029
-      }
-    ]
-  },
-  {
     "timestamp": "2026-09-17T17:24:52.080525Z",
     "next_meeting": "2026-10-28",
     "event_slug": "fed-decision-in-october-20260617190323537",
@@ -4955,6 +4842,65 @@
       {
         "label": "5.70%",
         "value": 0.0175
+      },
+      {
+        "label": "5.80%",
+        "value": 0.013
+      },
+      {
+        "label": "6.00%",
+        "value": 0.0085
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-16T06:17:09.399250Z",
+    "next_meeting": "2026-12-16",
+    "event_slug": "how-high-will-30-year-treasury-yield-go-before-2027",
+    "probabilities": [
+      {
+        "label": "5.40%",
+        "value": 1.0
+      },
+      {
+        "label": "5.45%",
+        "value": 1.0
+      },
+      {
+        "label": "5.50%",
+        "value": 1.0
+      },
+      {
+        "label": "5.55%",
+        "value": 1.0
+      },
+      {
+        "label": "5.60%",
+        "value": 1.0
+      },
+      {
+        "label": "5.65%",
+        "value": 1.0
+      },
+      {
+        "label": "5.40%",
+        "value": 1.0
+      },
+      {
+        "label": "5.50%",
+        "value": 0.03
+      },
+      {
+        "label": "5.70%",
+        "value": 0.0285
+      },
+      {
+        "label": "5.60%",
+        "value": 0.0275
+      },
+      {
+        "label": "5.90%",
+        "value": 0.0225
       },
       {
         "label": "5.80%",
