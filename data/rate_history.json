@@ -58,6 +58,6 @@
     }
   ],
   "source": "https://fred.stlouisfed.org/series/DFEDTARU",
-  "fetched_at_utc": "2026-12-18T00:58:19.130754Z",
+  "fetched_at_utc": "2026-12-19T00:52:15.603493Z",
   "error": "FRED fetch failed; preserving last successful data"
 }
