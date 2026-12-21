@@ -1,140 +1,5 @@
 [
   {
-    "timestamp": "2026-09-21T18:25:16.841257Z",
-    "next_meeting": "2026-10-28",
-    "event_slug": "fed-decision-in-october-20260617190323537",
-    "probabilities": [
-      {
-        "label": "25 bps increase",
-        "value": 0.495
-      },
-      {
-        "label": "No change",
-        "value": 0.485
-      },
-      {
-        "label": "50+ bps increase",
-        "value": 0.0085
-      },
-      {
-        "label": "25 bps decrease",
-        "value": 0.0055
-      },
-      {
-        "label": "50+ bps decrease",
-        "value": 0.0035
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-09-21T22:05:18.176627Z",
-    "next_meeting": "2026-10-28",
-    "event_slug": "fed-decision-in-october-20260617190323537",
-    "probabilities": [
-      {
-        "label": "25 bps increase",
-        "value": 0.525
-      },
-      {
-        "label": "No change",
-        "value": 0.465
-      },
-      {
-        "label": "50+ bps increase",
-        "value": 0.0085
-      },
-      {
-        "label": "25 bps decrease",
-        "value": 0.0055
-      },
-      {
-        "label": "50+ bps decrease",
-        "value": 0.0025
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-09-22T00:58:32.092843Z",
-    "next_meeting": "2026-10-28",
-    "event_slug": "fed-decision-in-october-20260617190323537",
-    "probabilities": [
-      {
-        "label": "25 bps increase",
-        "value": 0.525
-      },
-      {
-        "label": "No change",
-        "value": 0.465
-      },
-      {
-        "label": "50+ bps increase",
-        "value": 0.0085
-      },
-      {
-        "label": "25 bps decrease",
-        "value": 0.0055
-      },
-      {
-        "label": "50+ bps decrease",
-        "value": 0.0025
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-09-22T17:29:00.753895Z",
-    "next_meeting": "2026-10-28",
-    "event_slug": "how-many-dissent-at-the-october-fed-meeting",
-    "probabilities": [
-      {
-        "label": "0",
-        "value": 0.43
-      },
-      {
-        "label": "1",
-        "value": 0.205
-      },
-      {
-        "label": "4+",
-        "value": 0.125
-      },
-      {
-        "label": "3",
-        "value": 0.115
-      },
-      {
-        "label": "2",
-        "value": 0.11
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-09-22T20:25:31.417343Z",
-    "next_meeting": "2026-10-28",
-    "event_slug": "how-many-dissent-at-the-october-fed-meeting",
-    "probabilities": [
-      {
-        "label": "0",
-        "value": 0.43
-      },
-      {
-        "label": "1",
-        "value": 0.205
-      },
-      {
-        "label": "4+",
-        "value": 0.125
-      },
-      {
-        "label": "3",
-        "value": 0.115
-      },
-      {
-        "label": "2",
-        "value": 0.11
-      }
-    ]
-  },
-  {
     "timestamp": "2026-09-22T23:07:30.011872Z",
     "next_meeting": "2026-10-28",
     "event_slug": "how-many-dissent-at-the-october-fed-meeting",
@@ -5052,6 +4917,49 @@
       {
         "label": "Pause-Hike-Pause",
         "value": 0.155
+      },
+      {
+        "label": "Other",
+        "value": 0.0025
+      },
+      {
+        "label": "Hike-Pause-Hike",
+        "value": 0.0
+      },
+      {
+        "label": "Hike-Pause-Pause",
+        "value": 0.0
+      },
+      {
+        "label": "Hike-Hike-Hike",
+        "value": 0.0
+      },
+      {
+        "label": "Hike-Hike-Pause",
+        "value": 0.0
+      },
+      {
+        "label": "Pause-Pause-Hike",
+        "value": 0.0
+      },
+      {
+        "label": "Pause-Pause-Pause",
+        "value": 0.0
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-21T21:24:19.181561Z",
+    "next_meeting": "2027-01-27",
+    "event_slug": "fed-decisions-oct-jan",
+    "probabilities": [
+      {
+        "label": "Pause-Hike-Hike",
+        "value": 0.848
+      },
+      {
+        "label": "Pause-Hike-Pause",
+        "value": 0.145
       },
       {
         "label": "Other",
