@@ -1,59 +1,5 @@
 [
   {
-    "timestamp": "2026-09-24T23:56:03.908550Z",
-    "next_meeting": "2026-10-28",
-    "event_slug": "how-many-dissent-at-the-october-fed-meeting",
-    "probabilities": [
-      {
-        "label": "0",
-        "value": 0.435
-      },
-      {
-        "label": "1",
-        "value": 0.215
-      },
-      {
-        "label": "2",
-        "value": 0.125
-      },
-      {
-        "label": "4+",
-        "value": 0.11
-      },
-      {
-        "label": "3",
-        "value": 0.105
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-09-25T17:43:28.633863Z",
-    "next_meeting": "2026-10-28",
-    "event_slug": "how-many-dissent-at-the-october-fed-meeting",
-    "probabilities": [
-      {
-        "label": "0",
-        "value": 0.435
-      },
-      {
-        "label": "1",
-        "value": 0.235
-      },
-      {
-        "label": "4+",
-        "value": 0.125
-      },
-      {
-        "label": "2",
-        "value": 0.12
-      },
-      {
-        "label": "3",
-        "value": 0.105
-      }
-    ]
-  },
-  {
     "timestamp": "2026-09-25T20:59:36.488319Z",
     "next_meeting": "2026-10-28",
     "event_slug": "how-many-dissent-at-the-october-fed-meeting",
@@ -5017,6 +4963,49 @@
       {
         "label": "Other",
         "value": 0.007
+      },
+      {
+        "label": "Hike-Pause-Hike",
+        "value": 0.0
+      },
+      {
+        "label": "Hike-Pause-Pause",
+        "value": 0.0
+      },
+      {
+        "label": "Hike-Hike-Hike",
+        "value": 0.0
+      },
+      {
+        "label": "Hike-Hike-Pause",
+        "value": 0.0
+      },
+      {
+        "label": "Pause-Pause-Hike",
+        "value": 0.0
+      },
+      {
+        "label": "Pause-Pause-Pause",
+        "value": 0.0
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-24T19:20:50.584316Z",
+    "next_meeting": "2027-01-27",
+    "event_slug": "fed-decisions-oct-jan",
+    "probabilities": [
+      {
+        "label": "Pause-Hike-Hike",
+        "value": 0.881
+      },
+      {
+        "label": "Pause-Hike-Pause",
+        "value": 0.115
+      },
+      {
+        "label": "Other",
+        "value": 0.0065
       },
       {
         "label": "Hike-Pause-Hike",
