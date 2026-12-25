@@ -3,7 +3,7 @@
   "probabilities": [
     {
       "label": "Pause-Hike-Hike",
-      "value": 0.8785
+      "value": 0.879
     },
     {
       "label": "Pause-Hike-Pause",
@@ -41,6 +41,6 @@
   "event_title": "Fed decisions (Oct-Jan)",
   "event_slug": "fed-decisions-oct-jan",
   "source_url": "https://polymarket.com/event/fed-decisions-oct-jan",
-  "fetched_at_utc": "2026-12-25T19:09:08.617210Z",
+  "fetched_at_utc": "2026-12-25T23:29:23.179990Z",
   "calendar_source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
 }
