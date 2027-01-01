@@ -1,44 +1,44 @@
 {
-  "latest_date": "2026-12-29",
-  "previous_date": "2026-12-28",
+  "latest_date": "2026-12-30",
+  "previous_date": "2026-12-29",
   "table": [
     {
       "rate": "O/N",
-      "current": 4.21,
+      "current": 4.2,
       "change_bp": -1.0,
-      "avg_1w": 4.202,
-      "avg_1m": 4.0924,
-      "avg_ytd": 3.7279,
-      "avg_52w": 3.7285
+      "avg_1w": 4.208,
+      "avg_1m": 4.0973,
+      "avg_ytd": 3.7298,
+      "avg_52w": 3.7302
     },
     {
       "rate": "30D Avg",
-      "current": 4.10788,
-      "change_bp": 0.8,
-      "avg_1w": 4.0672,
-      "avg_1m": 3.9838,
-      "avg_ytd": 3.7148,
-      "avg_52w": 3.7158
+      "current": 4.11356,
+      "change_bp": 0.6,
+      "avg_1w": 4.0809,
+      "avg_1m": 3.9894,
+      "avg_ytd": 3.7164,
+      "avg_52w": 3.717
     },
     {
       "rate": "90D Avg",
-      "current": 3.99268,
-      "change_bp": 0.3,
-      "avg_1w": 3.9755,
-      "avg_1m": 3.9274,
-      "avg_ytd": 3.7271,
-      "avg_52w": 3.7306
+      "current": 3.99638,
+      "change_bp": 0.4,
+      "avg_1w": 3.9812,
+      "avg_1m": 3.9304,
+      "avg_ytd": 3.7282,
+      "avg_52w": 3.7304
     },
     {
       "rate": "180D Avg",
-      "current": 3.85709,
+      "current": 3.86027,
       "change_bp": 0.3,
-      "avg_1w": 3.8415,
-      "avg_1m": 3.8082,
-      "avg_ytd": 3.7937,
-      "avg_52w": 3.7986
+      "avg_1w": 3.8467,
+      "avg_1m": 3.8104,
+      "avg_ytd": 3.794,
+      "avg_52w": 3.7972
     }
   ],
-  "fetched_at_utc": "2026-12-31T01:48:05.820853Z",
+  "fetched_at_utc": "2027-01-01T01:58:04.236617Z",
   "source": "https://markets.newyorkfed.org/api/rates/secured/"
 }
