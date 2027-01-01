@@ -5057,5 +5057,48 @@
         "value": 0.0
       }
     ]
+  },
+  {
+    "timestamp": "2027-01-01T20:38:23.752757Z",
+    "next_meeting": "2027-01-27",
+    "event_slug": "fed-decisions-oct-jan",
+    "probabilities": [
+      {
+        "label": "Pause-Hike-Hike",
+        "value": 0.9195
+      },
+      {
+        "label": "Pause-Hike-Pause",
+        "value": 0.07
+      },
+      {
+        "label": "Other",
+        "value": 0.0075
+      },
+      {
+        "label": "Hike-Pause-Hike",
+        "value": 0.0
+      },
+      {
+        "label": "Hike-Pause-Pause",
+        "value": 0.0
+      },
+      {
+        "label": "Hike-Hike-Hike",
+        "value": 0.0
+      },
+      {
+        "label": "Hike-Hike-Pause",
+        "value": 0.0
+      },
+      {
+        "label": "Pause-Pause-Hike",
+        "value": 0.0
+      },
+      {
+        "label": "Pause-Pause-Pause",
+        "value": 0.0
+      }
+    ]
   }
 ]
